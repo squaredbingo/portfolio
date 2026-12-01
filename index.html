@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zubair Yousuf · Backend Engineer (Node.js, PostgreSQL, Kafka)</title>
+  <meta name="description" content="Zubair Yousuf is a backend engineer with almost 2 years of experience building Node.js APIs, multi-tenant SaaS, real-time systems and AI integrations. Open to backend roles, remote or on-site." />
+  <meta name="theme-color" content="#0b0c0e" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Zubair Yousuf · Backend Engineer" />
+  <meta property="og:description" content="Node.js backends, multi-tenant SaaS, Kafka, SSE and AI integrations. Open to backend roles." />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0e'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%23f2a93b'/%3E%3Cpath d='M16 20h22L16 46h24' stroke='%23ecebe7' stroke-width='6' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    // restore "quick view" (no 3D) before paint so there's no flash
+    if (localStorage.getItem('quick') === '1') document.documentElement.classList.add('quick');
+  </script>
+  <script type="importmap">
+    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
+  </script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Zubair Yousuf",
+      "jobTitle": "Software Engineer, Backend",
+      "address": { "@type": "PostalAddress", "addressLocality": "Srinagar", "addressRegion": "Jammu and Kashmir", "addressCountry": "IN" },
+      "email": "mailto:zy.khan37@gmail.com",
+      "alumniOf": "Islamic University of Science and Technology",
+      "knowsAbout": ["Node.js", "Express.js", "PostgreSQL", "Redis", "Apache Kafka", "Server-Sent Events", "Multi-tenant SaaS", "REST APIs"],
+      "sameAs": ["https://github.com/squaredbingo", "https://www.linkedin.com/in/zubairyousuf"]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Zubair Yousuf, home">zubair<span>.</span>yousuf</a>
+    <nav aria-label="Sections">
+      <a href="#work">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="quick-toggle" type="button" aria-pressed="false" title="Turn the 3D scene off for a faster, plain read">
+      <span class="qt-on">Quick view</span><span class="qt-off">3D view</span>
+    </button>
+  </header>
+
+  <!-- Live "packet trace" HUD: tracks which hop of the request journey you are on -->
+  <aside class="hud" aria-hidden="true">
+    <div class="hud-req"><span class="verb">GET</span> /zubair-yousuf</div>
+    <ol class="hops">
+      <li data-hop="0">gateway</li>
+      <li data-hop="1">rate-limit</li>
+      <li data-hop="2">kafka</li>
+      <li data-hop="3">postgres</li>
+      <li data-hop="4">sse</li>
+      <li data-hop="5">200 OK</li>
+    </ol>
+    <div class="hud-ms"><span id="ms">0</span> ms</div>
+  </aside>
+
+  <main id="main">
+    <!-- HOP 0: GATEWAY -->
+    <section class="hop hero" id="top" data-station="0">
+      <div class="panel panel-hero">
+        <p class="status"><span class="pulse" aria-hidden="true"></span>Open to backend roles · remote or on-site · IST (UTC+5:30)</p>
+        <h1>Zubair Yousuf</h1>
+        <p class="role">Backend engineer. Node.js, PostgreSQL, Redis, Kafka.</p>
+        <p class="lede">I build the parts of a product nobody sees until they break: multi-tenant APIs,
+          event queues, real-time streams and AI integrations. I test them, measure them and make them faster.</p>
+
+        <dl class="proof">
+          <div><dt>~2 yrs</dt><dd>production backend work</dd></div>
+          <div><dt>+35%</dt><dd>customer queries automated with AI chatbots at Telus Digital</dd></div>
+          <div><dt>−20%</dt><dd>API latency from compression and Redis caching</dd></div>
+          <div><dt>−25%</dt><dd>production bugs after refactors and reviews</dd></div>
+        </dl>
+
+        <div class="cta">
+          <a class="btn primary" href="Zubair-Yousuf-Resume.pdf" download>Download résumé <span aria-hidden="true">↓</span></a>
+          <a class="btn" href="mailto:zy.khan37@gmail.com?subject=Backend%20role">Email me</a>
+          <a class="text-link" href="https://github.com/squaredbingo" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="text-link" href="https://www.linkedin.com/in/zubairyousuf" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <p class="scroll-hint"><span aria-hidden="true">↓</span> Scroll to follow one request through the stack I build</p>
+      </div>
+    </section>
+
+    <!-- HOP 1: RATE LIMITER — how I work + experience -->
+    <section class="hop right" id="work" data-station="1">
+      <div class="panel">
+        <p class="eyebrow">// hop 1 · rate-limit · experience</p>
+        <h2>What I bring to a team</h2>
+        <ul class="traits">
+          <li><strong>I own features end to end.</strong> I built Grand Mirage PMS alone, from schema design to the Electron installer.</li>
+          <li><strong>I measure before I optimize.</strong> Latency and bug-rate gains come with numbers, not guesses.</li>
+          <li><strong>I ship with tests.</strong> Mocha, Chai, Supertest and Jest cover auth, billing and reporting paths.</li>
+        </ul>
+
+        <h3 class="sub">Experience</h3>
+        <ol class="timeline">
+          <li>
+            <div class="t-head"><strong>Telus Digital</strong><span>Sep 2025 – May 2026</span></div>
+            <p class="t-role">Software Engineer Associate</p>
+            <p>Integrated AI chatbots into client platforms on GCP, raising query automation by <b>35%</b>.
+              Cut third-party API latency by about <b>20%</b> with payload compression and Redis caching.
+              Added JWT auth, request sanitization and structured error handling.</p>
+          </li>
+          <li>
+            <div class="t-head"><strong>Solid Systems Global</strong><span>Oct 2023 – Nov 2024</span></div>
+            <p class="t-role">Junior Software Developer</p>
+            <p>Built full-stack internal tools in Node.js and React. Split monolith endpoints into modular REST
+              services with central error handling; reviews and profiling cut production bugs by about <b>25%</b>.</p>
+          </li>
+          <li>
+            <div class="t-head"><strong>Grand Mirage PMS</strong><span>Jun 2026 – now</span></div>
+            <p class="t-role">Independent project · multi-tenant hotel platform</p>
+            <p>Full case study below.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- HOP 2: KAFKA — flagship case study -->
+    <section class="hop" id="projects" data-station="2">
+      <div class="panel panel-wide">
+        <p class="eyebrow">// hop 2 · kafka · case study</p>
+        <div class="case-head">
+          <h2>Grand Mirage PMS</h2>
+          <span class="tag lock">Personal project · private repo</span>
+        </div>
+        <p class="case-lede">A property management system for hotels. Each hotel is a tenant with its own data, staff roles and
+          booking channels. I designed and built it alone.</p>
+
+        <figure class="arch">
+          <svg viewBox="0 0 640 300" role="img" aria-labelledby="arch-title arch-desc">
+            <title id="arch-title">Grand Mirage PMS architecture</title>
+            <desc id="arch-desc">Clients call an Express API. Middleware scopes every request to a tenant and checks roles before it reaches a pooled PostgreSQL database. OTA channel updates go through a Kafka topic to a sync worker. Live updates stream to clients over Server-Sent Events. A scheduled night audit writes PDF and Excel reports and emails them.</desc>
+            <defs>
+              <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="a-head" /></marker>
+            </defs>
+            <!-- clients -->
+            <g class="node"><rect x="8" y="24" width="128" height="44" rx="8" /><text x="72" y="44">Front desk</text><text x="72" y="59" class="s">Electron app</text></g>
+            <g class="node"><rect x="8" y="128" width="128" height="44" rx="8" /><text x="72" y="148">Guest QR</text><text x="72" y="163" class="s">check-in</text></g>
+            <g class="node"><rect x="8" y="232" width="128" height="44" rx="8" /><text x="72" y="252">Kitchen display</text><text x="72" y="267" class="s">KOT tickets</text></g>
+            <!-- api -->
+            <g class="node hot"><rect x="196" y="92" width="150" height="116" rx="10" /><text x="271" y="116">Express API</text>
+              <text x="271" y="144" class="s">tenant-scope mw</text><text x="271" y="162" class="s">RBAC</text><text x="271" y="180" class="s">Joi validation</text></g>
+            <!-- right side -->
+            <g class="node"><rect x="420" y="16" width="132" height="44" rx="8" /><text x="486" y="36">PostgreSQL</text><text x="486" y="51" class="s">pooled · Supabase</text></g>
+            <g class="node accent"><rect x="420" y="92" width="132" height="44" rx="8" /><text x="486" y="112">Kafka</text><text x="486" y="127" class="s">topic: ota-sync</text></g>
+            <g class="node"><rect x="420" y="168" width="132" height="44" rx="8" /><text x="486" y="188">SSE hub</text><text x="486" y="203" class="s">rooms · KOT · check-in</text></g>
+            <g class="node"><rect x="420" y="244" width="132" height="44" rx="8" /><text x="486" y="264">Night audit</text><text x="486" y="279" class="s">PDF · Excel · SMTP</text></g>
+            <g class="node ghost"><rect x="576" y="92" width="58" height="44" rx="8" /><text x="605" y="112">OTAs</text><text x="605" y="127" class="s">ARI</text></g>
+            <!-- edges -->
+            <path class="edge" d="M136 46 C170 46 170 120 196 120" marker-end="url(#ah)" />
+            <path class="edge" d="M136 150 L196 150" marker-end="url(#ah)" />
+            <path class="edge" d="M136 254 C170 254 170 186 196 186" marker-end="url(#ah)" />
+            <path class="edge" d="M346 110 C384 110 384 38 420 38" marker-end="url(#ah)" />
+            <path class="edge hot-edge" d="M346 128 C384 128 384 114 420 114" marker-end="url(#ah)" />
+            <path class="edge" d="M346 170 C384 170 384 190 420 190" marker-end="url(#ah)" />
+            <path class="edge" d="M552 114 L576 114" marker-end="url(#ah)" />
+            <path class="edge dash" d="M420 190 C300 230 200 262 136 262" marker-end="url(#ah)" />
+          </svg>
+          <figcaption>Booking writes never wait on OTA calls: channel updates are queued in Kafka and synced by a separate worker.</figcaption>
+        </figure>
+
+        <div class="decisions">
+          <div><h3>Tenant isolation</h3><p>Middleware scopes every query to the tenant before it reaches a route, so no handler can forget the filter.</p></div>
+          <div><h3>Decoupled channel sync</h3><p>Kafka queues two-way availability, rates and inventory updates, so a slow OTA can't block a booking.</p></div>
+          <div><h3>Live operations</h3><p>SSE pushes kitchen tickets, room status and QR check-ins without a polling loop. It also runs offline-first on desktop.</p></div>
+        </div>
+        <ul class="chips"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Supabase</li><li>Kafka</li><li>SSE</li><li>Electron</li><li>PDFKit</li><li>ExcelJS</li><li>Docker</li><li>Mocha · Chai · Supertest</li></ul>
+        <p class="note">The source is private. I can walk you through the code or give a live demo on a call.</p>
+      </div>
+    </section>
+
+    <!-- HOP 3: POSTGRES — other projects -->
+    <section class="hop right" data-station="3">
+      <div class="panel panel-wide">
+        <p class="eyebrow">// hop 3 · postgres · more work</p>
+        <h2>Shipped, live and open</h2>
+
+        <div class="grid">
+          <article class="card spot">
+            <div class="card-top"><h3>Leads API</h3><span class="tag live">Live</span></div>
+            <p>REST API that captures real-estate leads from five channels, merges open duplicates, and supports cursor pagination and atomic note updates.</p>
+            <ul class="chips"><li>Next.js 15</li><li>Supabase</li><li>Zod</li><li>Vitest</li></ul>
+            <div class="links"><a href="https://leads-api-beryl.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/squaredbingo/Leads-API" target="_blank" rel="noopener">Source ↗</a></div>
+          </article>
+
+          <article class="card spot">
+            <div class="card-top"><h3>Showing Day Planner</h3><span class="tag live">Live</span></div>
+            <p>Mobile-first app that helps Toronto-area realtors pick the best weather windows for showings and track team bookings when forecasts change.</p>
+            <ul class="chips"><li>TypeScript</li><li>Next.js</li><li>Supabase RLS</li><li>Vitest</li></ul>
+            <div class="links"><a href="https://showing-day-planner-iota.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/squaredbingo/Showing-Day-Planner" target="_blank" rel="noopener">Source ↗</a></div>
+          </article>
+
+          <article class="card spot">
+            <div class="card-top"><h3>Leadscrapper</h3><span class="tag lock">Private repo</span></div>
+            <p>Manifest V3 extension for Chrome and Edge, plus a Python CLI, that turns B2B directory listings into campaign-ready CSVs. Decodes Cloudflare-obfuscated emails and normalizes phone numbers.</p>
+            <ul class="chips"><li>Chrome MV3</li><li>JavaScript</li><li>Python</li></ul>
+            <div class="links"><span class="muted">Demo on request</span></div>
+          </article>
+
+          <article class="card spot">
+            <div class="card-top"><h3>Redis Rate Limiter</h3><span class="tag">Source</span></div>
+            <p>Sliding-window limiter as Express middleware. Atomic Redis counters keep quotas shared across Kubernetes replicas and return standard 429 responses with headers.</p>
+            <ul class="chips"><li>Node.js</li><li>Redis</li><li>Docker</li><li>Kubernetes</li></ul>
+            <div class="links"><a href="https://github.com/squaredbingo/redis-rate-limitter" target="_blank" rel="noopener">Source ↗</a></div>
+          </article>
+
+          <article class="card spot wide">
+            <div class="card-top"><h3>Money Tracker</h3><span class="tag">Source</span></div>
+            <p>Expense analytics from SMS bank messages. Parses transactions into MongoDB and uses aggregation pipelines for category and monthly cash-flow reports.</p>
+            <ul class="chips"><li>Express</li><li>MongoDB</li><li>JWT</li><li>Jest</li></ul>
+            <div class="links"><a href="https://github.com/squaredbingo/money-tracker" target="_blank" rel="noopener">Source ↗</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOP 4: SSE — stack + open source -->
+    <section class="hop" id="stack" data-station="4">
+      <div class="panel">
+        <p class="eyebrow">// hop 4 · sse · stack</p>
+        <h2>Tools I use in production</h2>
+        <dl class="stack">
+          <dt>Backend</dt><dd>Node.js, Express, REST, SSE, Kafka, microservices, Spring Boot</dd>
+          <dt>Data</dt><dd>PostgreSQL, MongoDB, Redis, Supabase, connection pooling, migrations</dd>
+          <dt>Security</dt><dd>JWT, RBAC, password hashing, Helmet CSP, rate limiting, input validation</dd>
+          <dt>Ops</dt><dd>Docker, Kubernetes, GCP, GitHub Actions, Nginx</dd>
+          <dt>Testing</dt><dd>Mocha, Chai, Supertest, Jest, Vitest</dd>
+          <dt>Frontend</dt><dd>React, Next.js, Electron, Chrome Extensions MV3, Capacitor</dd>
+          <dt>Languages</dt><dd>JavaScript, TypeScript, SQL, Python, Java, C++</dd>
+        </dl>
+
+        <article class="card oss">
+          <div class="card-top"><h3>kashmiri-idioms</h3><span class="tag">Open source · npm</span></div>
+          <p>Zero-dependency library of Kashmiri idioms with English meanings and usage examples. Ships both CommonJS and ESM.</p>
+          <pre class="code"><span class="muted">$</span> npm i kashmiri-idioms</pre>
+          <div class="links"><a href="https://www.npmjs.com/package/kashmiri-idioms" target="_blank" rel="noopener">npm ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOP 5: 200 OK — Kashmir workstation -->
+    <section class="hop final" id="contact" data-station="5">
+      <div class="panel panel-final">
+        <p class="eyebrow">// 200 OK · delivered from Srinagar</p>
+        <h2>Hiring for backend? Let's talk.</h2>
+        <p>Open to backend and full-stack roles, remote or on-site. I usually reply within a day.
+          It's <span id="localtime" class="mono">--:--</span> in Srinagar right now.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:zy.khan37@gmail.com?subject=Backend%20role">zy.khan37@gmail.com</a>
+          <a class="btn" href="Zubair-Yousuf-Resume.pdf" download>Résumé (PDF)</a>
+          <a class="text-link" href="https://www.linkedin.com/in/zubairyousuf" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="text-link" href="https://github.com/squaredbingo" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+        <p class="foot">B.Tech, Computer Science · IUST Kashmir · 2022</p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
